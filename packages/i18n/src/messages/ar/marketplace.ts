@@ -2479,6 +2479,28 @@ export const messages = {
   "marketplace.plugin.monid.prompt.posts":
     "ابحث باستخدام Monid عن منشورات حديثة على X حول وكلاء الذكاء الاصطناعي ولخّصها. أخبرني بالسعر أولًا.",
   "marketplace.plugin.monid.prompt.tools": "ما أدوات بيانات الشركات المتوفرة في Monid، وكم تكلفة كل منها؟",
+  "marketplace.plugin.arca.tagline": "إدارة المهام والأتمتة",
+  "marketplace.plugin.arca.description":
+    "يمنح Arca وكلاءك قدرات إدارة المهام والأتمتة. Arca أداة لإدارة المهام والأتمتة تساعدك على تنظيم مهامك ومشاريعك.",
+  "marketplace.plugin.arca.app": "مساحات العمل والمهام والمزيد، عبر خادم MCP الخاص بـ Arca باستخدام مفتاح API.",
+  "marketplace.plugin.arca.prompt.workspaces": "ما مساحات العمل الموجودة في حسابي على Arca؟",
+  "marketplace.plugin.arca.prompt.listPending": "اعرض كل المهام المعلّقة في حسابي على Arca.",
+  "marketplace.plugin.arca.prompt.newTask": "أنشئ مهمة جديدة في حسابي على Arca.",
+  "marketplace.plugin.arca.auth.apiKey": "مفتاح API الخاص بـ Arca",
+  "marketplace.plugin.arca.hint.apiKey": "إعدادات Arca → مفاتيح API",
+  "marketplace.plugin.greip.tagline": "إشارات الاحتيال من حسابك على Greip",
+  "marketplace.plugin.greip.description":
+    "يتيح Greip لوكلائك إجراء تحليل الاحتيال والمخاطر في الوقت الفعلي. Greip أداة لتحليل الاحتيال والمخاطر تساعدك على اكتشاف الاحتيال والمخاطر ومنعهما. يمكنك استخدام Greip لتقييم عناوين البريد الإلكتروني وأرقام الهواتف والمدفوعات، إضافةً إلى البحث عن خدمات مثل عناوين IP والنطاقات وأرقام BIN وأرقام IBAN والمزيد.",
+  "marketplace.plugin.greip.app":
+    "تقييم البريد الإلكتروني والهاتف والمدفوعات وعناوين IP، والبحث عن أسماء النطاقات وأرقام BIN وأرقام IBAN، عبر خادم MCP الخاص بـ Greip مع تسجيل الدخول عبر المتصفح.",
+  "marketplace.plugin.greip.prompt.todayAlerts": "ما التنبيهات الخاصة باليوم؟",
+  "marketplace.plugin.greip.prompt.accountInsights": "ما الرؤى الخاصة بحسابي؟",
+  "marketplace.plugin.greip.prompt.emailScoring": "قيّم عنوان بريد إلكتروني.",
+  "marketplace.plugin.greip.prompt.phoneScoring": "قيّم رقم هاتف.",
+  "marketplace.plugin.greip.prompt.paymentScoring": "قيّم عملية دفع.",
+  "marketplace.plugin.greip.prompt.ipScoring": "قيّم عنوان IP.",
+  "marketplace.plugin.greip.prompt.binLookup": "ابحث عن رقم تعريف البنك (BIN).",
+  "marketplace.plugin.greip.prompt.ibanLookup": "ابحث عن رقم الحساب المصرفي الدولي (IBAN).",
   "marketplace.auth.apiKey": "مفتاح API",
   "marketplace.auth.personalApiKey": "مفتاح API شخصي",
   "marketplace.auth.createKey": "إنشاء مفتاح",

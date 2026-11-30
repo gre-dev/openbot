@@ -2772,6 +2772,29 @@ export const messages = {
   "marketplace.plugin.monid.prompt.posts":
     "Trova con Monid i post recenti di X sugli agenti IA e riassumili. Dimmi prima il prezzo.",
   "marketplace.plugin.monid.prompt.tools": "Quali strumenti per i dati aziendali ha Monid, e quanto costa ciascuno?",
+  "marketplace.plugin.arca.tagline": "Gestione delle attività e automazione",
+  "marketplace.plugin.arca.description":
+    "Arca offre ai tuoi agenti funzionalità di gestione delle attività e automazione. Arca è uno strumento di gestione delle attività e automazione che ti aiuta a gestire attività e progetti.",
+  "marketplace.plugin.arca.app":
+    "Spazi di lavoro, attività e altro ancora, tramite il server MCP di Arca con una chiave API.",
+  "marketplace.plugin.arca.prompt.workspaces": "Quali spazi di lavoro ci sono nel mio account Arca?",
+  "marketplace.plugin.arca.prompt.listPending": "Elenca tutte le attività in sospeso nel mio account Arca.",
+  "marketplace.plugin.arca.prompt.newTask": "Crea una nuova attività nel mio account Arca.",
+  "marketplace.plugin.arca.auth.apiKey": "Chiave API di Arca",
+  "marketplace.plugin.arca.hint.apiKey": "Impostazioni di Arca → Chiavi API",
+  "marketplace.plugin.greip.tagline": "Segnali di frode dal tuo account Greip",
+  "marketplace.plugin.greip.description":
+    "Greip consente ai tuoi agenti di eseguire analisi di frode e rischio in tempo reale. Greip è uno strumento di analisi di frode e rischio che ti aiuta a rilevare e prevenire frodi e rischi. Puoi usare Greip per valutare indirizzi email, numeri di telefono, pagamenti e cercare servizi come indirizzi IP, domini, BIN, IBAN e altro.",
+  "marketplace.plugin.greip.app":
+    "Valutazione di email, telefoni, pagamenti e indirizzi IP, e ricerca di nomi di dominio, BIN e IBAN, tramite il server MCP di Greip con accesso dal browser.",
+  "marketplace.plugin.greip.prompt.todayAlerts": "Quali sono gli avvisi di oggi?",
+  "marketplace.plugin.greip.prompt.accountInsights": "Quali sono gli approfondimenti per il mio account?",
+  "marketplace.plugin.greip.prompt.emailScoring": "Valuta un indirizzo email.",
+  "marketplace.plugin.greip.prompt.phoneScoring": "Valuta un numero di telefono.",
+  "marketplace.plugin.greip.prompt.paymentScoring": "Valuta un pagamento.",
+  "marketplace.plugin.greip.prompt.ipScoring": "Valuta un indirizzo IP.",
+  "marketplace.plugin.greip.prompt.binLookup": "Cerca un Bank Identification Number (BIN).",
+  "marketplace.plugin.greip.prompt.ibanLookup": "Cerca un International Bank Account Number (IBAN).",
   "marketplace.auth.apiKey": "Chiave API",
   "marketplace.auth.personalApiKey": "Chiave API personale",
   "marketplace.auth.createKey": "Genera una chiave",

@@ -2658,6 +2658,28 @@ export const messages = {
     "Найдите через Monid недавние публикации в X об ИИ-агентах и кратко изложите их. Сначала назовите цену.",
   "marketplace.plugin.monid.prompt.tools":
     "Какие инструменты с данными о компаниях есть в Monid и сколько стоит каждый?",
+  "marketplace.plugin.arca.tagline": "Управление задачами и автоматизация",
+  "marketplace.plugin.arca.description":
+    "Arca даёт вашим агентам возможности управления задачами и автоматизации. Arca — это инструмент управления задачами и автоматизации, который помогает управлять задачами и проектами.",
+  "marketplace.plugin.arca.app": "Рабочие пространства, задачи и другое через сервер MCP Arca с API-ключом.",
+  "marketplace.plugin.arca.prompt.workspaces": "Какие рабочие пространства есть в моём аккаунте Arca?",
+  "marketplace.plugin.arca.prompt.listPending": "Покажите все ожидающие задачи в моём аккаунте Arca.",
+  "marketplace.plugin.arca.prompt.newTask": "Создайте новую задачу в моём аккаунте Arca.",
+  "marketplace.plugin.arca.auth.apiKey": "API-ключ Arca",
+  "marketplace.plugin.arca.hint.apiKey": "Настройки Arca → API-ключи",
+  "marketplace.plugin.greip.tagline": "Сигналы мошенничества из вашего аккаунта Greip",
+  "marketplace.plugin.greip.description":
+    "Greip позволяет вашим агентам проводить анализ мошенничества и рисков в реальном времени. Greip — это инструмент анализа мошенничества и рисков, который помогает выявлять и предотвращать мошенничество и риски. С помощью Greip можно оценивать адреса электронной почты, номера телефонов и платежи, а также искать сервисы, такие как IP-адреса, домены, BIN, IBAN и другие.",
+  "marketplace.plugin.greip.app":
+    "Оценка электронной почты, телефонов, платежей и IP-адресов, а также поиск доменных имён, BIN и IBAN через сервер MCP Greip со входом через браузер.",
+  "marketplace.plugin.greip.prompt.todayAlerts": "Какие оповещения есть на сегодня?",
+  "marketplace.plugin.greip.prompt.accountInsights": "Какие сведения есть по моему аккаунту?",
+  "marketplace.plugin.greip.prompt.emailScoring": "Оцените адрес электронной почты.",
+  "marketplace.plugin.greip.prompt.phoneScoring": "Оцените номер телефона.",
+  "marketplace.plugin.greip.prompt.paymentScoring": "Оцените платёж.",
+  "marketplace.plugin.greip.prompt.ipScoring": "Оцените IP-адрес.",
+  "marketplace.plugin.greip.prompt.binLookup": "Найдите Bank Identification Number (BIN).",
+  "marketplace.plugin.greip.prompt.ibanLookup": "Найдите International Bank Account Number (IBAN).",
   "marketplace.auth.apiKey": "API-ключ",
   "marketplace.auth.personalApiKey": "Личный API-ключ",
   "marketplace.auth.createKey": "Создать ключ",

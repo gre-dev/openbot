@@ -2682,6 +2682,28 @@ export const messages = {
   "marketplace.plugin.monid.prompt.posts":
     "Zoek met Monid recente X-berichten over AI-agents en vat ze samen. Vertel me eerst de prijs.",
   "marketplace.plugin.monid.prompt.tools": "Welke tools voor bedrijfsgegevens heeft Monid, en wat kost elke tool?",
+  "marketplace.plugin.arca.tagline": "Taakbeheer en automatisering",
+  "marketplace.plugin.arca.description":
+    "Arca geeft je agents mogelijkheden voor taakbeheer en automatisering. Arca is een tool voor taakbeheer en automatisering die je helpt je taken en projecten te beheren.",
+  "marketplace.plugin.arca.app": "Werkruimtes, taken en meer, via de MCP-server van Arca met een API-sleutel.",
+  "marketplace.plugin.arca.prompt.workspaces": "Welke werkruimtes staan in mijn Arca-account?",
+  "marketplace.plugin.arca.prompt.listPending": "Toon alle openstaande taken in mijn Arca-account.",
+  "marketplace.plugin.arca.prompt.newTask": "Maak een nieuwe taak in mijn Arca-account.",
+  "marketplace.plugin.arca.auth.apiKey": "Arca API-sleutel",
+  "marketplace.plugin.arca.hint.apiKey": "Arca-instellingen → API-sleutels",
+  "marketplace.plugin.greip.tagline": "Fraudesignalen van je Greip-account",
+  "marketplace.plugin.greip.description":
+    "Met Greip kunnen je agents realtime fraude- en risicoanalyses uitvoeren. Greip is een tool voor fraude- en risicoanalyse die je helpt fraude en risico's op te sporen en te voorkomen. Je kunt Greip gebruiken om e-mailadressen, telefoonnummers en betalingen te scoren, en om diensten zoals IP-adressen, domeinen, BIN's, IBAN's en meer op te zoeken.",
+  "marketplace.plugin.greip.app":
+    "E-mails, telefoons, betalingen en IP-adressen scoren, en domeinnamen, BIN's en IBAN's opzoeken, via de MCP-server van Greip met browserlogin.",
+  "marketplace.plugin.greip.prompt.todayAlerts": "Wat zijn de waarschuwingen voor vandaag?",
+  "marketplace.plugin.greip.prompt.accountInsights": "Wat zijn de inzichten voor mijn account?",
+  "marketplace.plugin.greip.prompt.emailScoring": "Scoor een e-mailadres.",
+  "marketplace.plugin.greip.prompt.phoneScoring": "Scoor een telefoonnummer.",
+  "marketplace.plugin.greip.prompt.paymentScoring": "Scoor een betaling.",
+  "marketplace.plugin.greip.prompt.ipScoring": "Scoor een IP-adres.",
+  "marketplace.plugin.greip.prompt.binLookup": "Zoek een Bank Identification Number (BIN) op.",
+  "marketplace.plugin.greip.prompt.ibanLookup": "Zoek een International Bank Account Number (IBAN) op.",
   "marketplace.auth.apiKey": "API-sleutel",
   "marketplace.auth.personalApiKey": "Persoonlijke API-sleutel",
   "marketplace.auth.createKey": "Sleutel maken",

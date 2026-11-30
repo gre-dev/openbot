@@ -2361,6 +2361,28 @@ export const messages = {
   "marketplace.plugin.monid.prompt.posts":
     "Monid로 AI 에이전트에 관한 최근 X 게시물을 찾아서 요약해 줘. 가격부터 먼저 알려 줘.",
   "marketplace.plugin.monid.prompt.tools": "Monid에는 어떤 기업 데이터 도구가 있고, 각각 비용이 얼마야?",
+  "marketplace.plugin.arca.tagline": "작업 관리 및 자동화",
+  "marketplace.plugin.arca.description":
+    "Arca는 에이전트에 작업 관리와 자동화 기능을 제공해요. Arca는 작업과 프로젝트를 관리할 수 있게 도와주는 작업 관리 및 자동화 도구예요.",
+  "marketplace.plugin.arca.app": "Arca의 MCP 서버를 통해 API 키로 워크스페이스, 작업 등에 접근할 수 있어요.",
+  "marketplace.plugin.arca.prompt.workspaces": "내 Arca 계정에는 어떤 워크스페이스가 있어?",
+  "marketplace.plugin.arca.prompt.listPending": "내 Arca 계정의 대기 중인 작업을 모두 보여 줘.",
+  "marketplace.plugin.arca.prompt.newTask": "내 Arca 계정에 새 작업을 만들어 줘.",
+  "marketplace.plugin.arca.auth.apiKey": "Arca API 키",
+  "marketplace.plugin.arca.hint.apiKey": "Arca 설정 → API 키",
+  "marketplace.plugin.greip.tagline": "Greip 계정의 사기 신호",
+  "marketplace.plugin.greip.description":
+    "Greip을 사용하면 에이전트가 실시간으로 사기 및 위험 분석을 수행할 수 있어요. Greip은 사기와 위험을 탐지하고 예방하도록 도와주는 사기·위험 분석 도구예요. Greip으로 이메일 주소, 전화번호, 결제를 평가하고 IP 주소, 도메인, BIN, IBAN 등의 조회 서비스도 이용할 수 있어요.",
+  "marketplace.plugin.greip.app":
+    "Greip의 MCP 서버를 통해 브라우저 로그인으로 이메일, 전화, 결제, IP 주소를 평가하고 도메인, BIN, IBAN을 조회해요.",
+  "marketplace.plugin.greip.prompt.todayAlerts": "오늘의 알림은 뭐가 있어?",
+  "marketplace.plugin.greip.prompt.accountInsights": "내 계정의 인사이트는 뭐가 있어?",
+  "marketplace.plugin.greip.prompt.emailScoring": "이메일 주소를 평가해 줘.",
+  "marketplace.plugin.greip.prompt.phoneScoring": "전화번호를 평가해 줘.",
+  "marketplace.plugin.greip.prompt.paymentScoring": "결제를 평가해 줘.",
+  "marketplace.plugin.greip.prompt.ipScoring": "IP 주소를 평가해 줘.",
+  "marketplace.plugin.greip.prompt.binLookup": "BIN(Bank Identification Number)을 조회해 줘.",
+  "marketplace.plugin.greip.prompt.ibanLookup": "IBAN(International Bank Account Number)을 조회해 줘.",
   "marketplace.auth.apiKey": "API 키",
   "marketplace.auth.personalApiKey": "개인 API 키",
   "marketplace.auth.createKey": "키 만들기",

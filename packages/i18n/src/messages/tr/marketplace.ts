@@ -2626,6 +2626,29 @@ export const messages = {
   "marketplace.plugin.monid.prompt.posts":
     "Monid ile yapay zekâ ajanları hakkındaki son X gönderilerini bul ve özetle. Önce bana fiyatı söyle.",
   "marketplace.plugin.monid.prompt.tools": "Monid'de hangi şirket verisi araçları var ve her birinin ücreti ne kadar?",
+  "marketplace.plugin.arca.tagline": "Görev yönetimi ve otomasyon",
+  "marketplace.plugin.arca.description":
+    "Arca, ajanlarınıza görev yönetimi ve otomasyon yetenekleri sunar. Arca, görevlerinizi ve projelerinizi yönetmenize yardımcı olan bir görev yönetimi ve otomasyon aracıdır.",
+  "marketplace.plugin.arca.app":
+    "Arca'nın MCP sunucusu üzerinden API anahtarıyla çalışma alanları, görevler ve daha fazlası.",
+  "marketplace.plugin.arca.prompt.workspaces": "Arca hesabımda hangi çalışma alanları var?",
+  "marketplace.plugin.arca.prompt.listPending": "Arca hesabımdaki tüm bekleyen görevleri listele.",
+  "marketplace.plugin.arca.prompt.newTask": "Arca hesabımda yeni bir görev oluştur.",
+  "marketplace.plugin.arca.auth.apiKey": "Arca API anahtarı",
+  "marketplace.plugin.arca.hint.apiKey": "Arca ayarları → API anahtarları",
+  "marketplace.plugin.greip.tagline": "Greip hesabınızdan gelen dolandırıcılık sinyalleri",
+  "marketplace.plugin.greip.description":
+    "Greip, ajanlarınızın gerçek zamanlı dolandırıcılık ve risk analizi yapmasını sağlar. Greip, dolandırıcılık ve riskleri tespit edip önlemenize yardımcı olan bir dolandırıcılık ve risk analizi aracıdır. Greip ile e-posta adreslerini, telefon numaralarını ve ödemeleri puanlayabilir; IP adresleri, alan adları, BIN'ler, IBAN'lar ve daha fazlası gibi hizmetlerde arama yapabilirsiniz.",
+  "marketplace.plugin.greip.app":
+    "E-posta, telefon, ödeme ve IP adresi puanlama ile alan adı, BIN ve IBAN araması, tarayıcıyla oturum açarak Greip'in MCP sunucusu üzerinden.",
+  "marketplace.plugin.greip.prompt.todayAlerts": "Bugünkü uyarılar neler?",
+  "marketplace.plugin.greip.prompt.accountInsights": "Hesabımın içgörüleri neler?",
+  "marketplace.plugin.greip.prompt.emailScoring": "Bir e-posta adresini puanla.",
+  "marketplace.plugin.greip.prompt.phoneScoring": "Bir telefon numarasını puanla.",
+  "marketplace.plugin.greip.prompt.paymentScoring": "Bir ödemeyi puanla.",
+  "marketplace.plugin.greip.prompt.ipScoring": "Bir IP adresini puanla.",
+  "marketplace.plugin.greip.prompt.binLookup": "Bir Bank Identification Number (BIN) ara.",
+  "marketplace.plugin.greip.prompt.ibanLookup": "Bir International Bank Account Number (IBAN) ara.",
   "marketplace.auth.apiKey": "API anahtarı",
   "marketplace.auth.personalApiKey": "Kişisel API anahtarı",
   "marketplace.auth.createKey": "Anahtar oluştur",

@@ -17,7 +17,7 @@ export interface PluginCatalogIndex {
 export const PLUGIN_CATALOG_INDEX: PluginCatalogIndex = {
   schemaVersion: 1,
   catalogVersion: "v1",
-  catalogSha256: "339b7c200e0a8e34b5bfefb8fd7856040ad2517b851f8771e90d28f592f356ba",
+  catalogSha256: "23758961017e4215ea573ad738879c2feb505620e6a6f532919d782c6151519f",
   updatedAt: "2026-11-10T00:00:00.000Z",
   plugins: [
     { slug: "aave", version: "1.0.0", featured: true },
@@ -97,6 +97,7 @@ export const PLUGIN_CATALOG_INDEX: PluginCatalogIndex = {
     { slug: "ando", version: "1.0.0", featured: false },
     { slug: "apify", version: "1.0.0", featured: false },
     { slug: "apollo", version: "1.0.0", featured: false },
+    { slug: "arca", version: "1.0.0", featured: false },
     { slug: "artie", version: "1.0.0", featured: false },
     { slug: "atlan", version: "1.0.0", featured: false },
     { slug: "attio", version: "1.0.0", featured: false },
@@ -161,6 +162,7 @@ export const PLUGIN_CATALOG_INDEX: PluginCatalogIndex = {
     { slug: "grafana", version: "1.0.0", featured: false },
     { slug: "granola", version: "1.0.0", featured: false },
     { slug: "greenhouse", version: "1.0.0", featured: false },
+    { slug: "greip", version: "1.0.0", featured: false },
     { slug: "guru", version: "1.0.0", featured: false },
     { slug: "harmonic", version: "1.0.0", featured: false },
     { slug: "helium10", version: "1.0.0", featured: false },
@@ -3248,6 +3250,58 @@ export const PLUGIN_CATALOG_DETAILS: Record<string, PluginCatalogDetail> = {
     termsUrl: "https://www.apollo.io/terms",
     skills: [],
   },
+  arca: {
+    slug: "arca",
+    name: "Arca",
+    tagline: "Task management and automation",
+    description:
+      "Arca gives your agents task management and automation capabilities. Arca is a task management and automation tool that helps you manage your tasks and projects.",
+    category: "productivity",
+    creatorName: "Arca",
+    iconUrl: "https://getarca.app/images/arca-logo.png",
+    version: "1.0.0",
+    prompts: [
+      { id: "prompt-workspaces", text: "What workspaces are in my Arca account?" },
+      { id: "prompt-list-pending", text: "List all pending tasks in my Arca account?" },
+      { id: "prompt-new-task", text: "Create a new task in my Arca account." },
+    ],
+    apps: [
+      {
+        id: "app-arca-mcp",
+        name: "Arca",
+        description: "Workspaces, tasks, and more, over Arca's MCP server with an API key.",
+        iconUrl: "https://getarca.app/images/arca-logo.png",
+        server: {
+          name: "arca",
+          transport: "http",
+          url: "https://mcp.getarca.app/mcp",
+          auth: [
+            {
+              id: "arca-key",
+              kind: "key",
+              label: "Arca API key",
+              fields: [
+                {
+                  id: "token",
+                  label: "Arca API key",
+                  header: "Authorization",
+                  prefix: "Bearer ",
+                  placeholder: "arca_…",
+                  hint: "Arca settings → API keys",
+                },
+              ],
+              docsUrl: "https://docs.getarca.app/api-reference/authentication#creating-an-api-key",
+              docsLabel: "Create a key",
+            },
+          ],
+        },
+      },
+    ],
+    websiteUrl: "https://getarca.app",
+    privacyPolicyUrl: "https://getarca.app/legal/privacy-policy",
+    termsUrl: "https://getarca.app/legal/terms-of-service",
+    skills: [],
+  },
   artie: {
     slug: "artie",
     name: "Artie",
@@ -5480,6 +5534,46 @@ export const PLUGIN_CATALOG_DETAILS: Record<string, PluginCatalogDetail> = {
     websiteUrl: "https://www.greenhouse.com",
     privacyPolicyUrl: "https://www.greenhouse.com/privacy-policy",
     termsUrl: "https://www.greenhouse.com/legal",
+    skills: [],
+  },
+  greip: {
+    slug: "greip",
+    name: "Greip",
+    tagline: "Fraud signals from your Greip account",
+    description:
+      "Greip lets your agents perform real-time fraud and risk analysis. Greip is a fraud and risk analysis tool that helps you detect and prevent fraud and risk. You can use Greip to score email addresses, phone numbers, payments, as well as lookup services like IP addresses, domains, BINs, IBANs, and more.",
+    category: "data-analytics",
+    creatorName: "Greip",
+    iconUrl: "https://greip.io/img/app-icon-180.png",
+    version: "1.0.0",
+    prompts: [
+      { id: "prompt-today-alerts", text: "What are the alerts for today?" },
+      { id: "prompt-account-insights", text: "What are the insights for my account?" },
+      { id: "prompt-email-scoring", text: "Score an email address." },
+      { id: "prompt-phone-scoring", text: "Score a phone number." },
+      { id: "prompt-payment-scoring", text: "Score a payment." },
+      { id: "prompt-ip-scoring", text: "Score an IP address." },
+      { id: "prompt-bin-lookup", text: "Lookup a Bank Identification Number (BIN)." },
+      { id: "prompt-iban-lookup", text: "Lookup an International Bank Account Number (IBAN)." },
+    ],
+    apps: [
+      {
+        id: "app-greip-mcp",
+        name: "Greip",
+        description:
+          "Email scoring, phone scoring, payment scoring, IP address scoring, domain name lookup, BIN lookup, and IBAN lookup, over Greip's MCP server with browser sign-in.",
+        iconUrl: "https://greip.io/img/app-icon-180.png",
+        server: {
+          name: "Greip",
+          transport: "http",
+          url: "https://dashboard.greip.io/mcp",
+          auth: [{ id: "greip-oauth", kind: "link", label: "Sign in" }],
+        },
+      },
+    ],
+    websiteUrl: "https://greip.io",
+    privacyPolicyUrl: "https://greip.io/legal-and-security/privacy",
+    termsUrl: "https://greip.io/legal-and-security/terms",
     skills: [],
   },
   guru: {

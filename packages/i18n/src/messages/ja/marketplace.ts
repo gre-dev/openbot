@@ -2691,6 +2691,28 @@ export const messages = {
     "Monid で AI エージェントに関する最近の X の投稿を探して、要約してください。先に価格を教えてください。",
   "marketplace.plugin.monid.prompt.tools":
     "Monid にはどんな企業データのツールがありますか？それぞれの料金はいくらですか？",
+  "marketplace.plugin.arca.tagline": "タスク管理と自動化",
+  "marketplace.plugin.arca.description":
+    "Arca は、エージェントにタスク管理と自動化の機能を提供します。Arca は、タスクやプロジェクトを管理できるタスク管理・自動化ツールです。",
+  "marketplace.plugin.arca.app": "Arca の MCP サーバーを通じて、API キーでワークスペースやタスクなどを操作します。",
+  "marketplace.plugin.arca.prompt.workspaces": "Arca アカウントにあるワークスペースはどれですか？",
+  "marketplace.plugin.arca.prompt.listPending": "Arca アカウントの未完了タスクをすべて一覧にしてください。",
+  "marketplace.plugin.arca.prompt.newTask": "Arca アカウントに新しいタスクを作成してください。",
+  "marketplace.plugin.arca.auth.apiKey": "Arca API キー",
+  "marketplace.plugin.arca.hint.apiKey": "Arca の設定 → API キー",
+  "marketplace.plugin.greip.tagline": "Greip アカウントからの不正検知シグナル",
+  "marketplace.plugin.greip.description":
+    "Greip を使うと、エージェントが不正行為とリスクの分析をリアルタイムで実行できます。Greip は、不正行為やリスクの検出と防止に役立つ不正・リスク分析ツールです。Greip はメールアドレス、電話番号、支払いのスコアリングに加え、IP アドレス、ドメイン、BIN、IBAN などの検索にも使えます。",
+  "marketplace.plugin.greip.app":
+    "Greip の MCP サーバーを通じて、ブラウザーでサインインしてメール、電話、支払い、IP アドレスのスコアリングとドメイン、BIN、IBAN の検索を行います。",
+  "marketplace.plugin.greip.prompt.todayAlerts": "今日のアラートは何ですか？",
+  "marketplace.plugin.greip.prompt.accountInsights": "私のアカウントのインサイトは何ですか？",
+  "marketplace.plugin.greip.prompt.emailScoring": "メールアドレスをスコアリングしてください。",
+  "marketplace.plugin.greip.prompt.phoneScoring": "電話番号をスコアリングしてください。",
+  "marketplace.plugin.greip.prompt.paymentScoring": "支払いをスコアリングしてください。",
+  "marketplace.plugin.greip.prompt.ipScoring": "IP アドレスをスコアリングしてください。",
+  "marketplace.plugin.greip.prompt.binLookup": "銀行識別番号（BIN）を検索してください。",
+  "marketplace.plugin.greip.prompt.ibanLookup": "国際銀行口座番号（IBAN）を検索してください。",
   "marketplace.auth.apiKey": "API キー",
   "marketplace.auth.personalApiKey": "個人用 API キー",
   "marketplace.auth.createKey": "キーを作成",

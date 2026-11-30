@@ -2526,6 +2526,28 @@ export const messages = defineMessages("marketplace", {
   "marketplace.plugin.monid.prompt.posts":
     "Find recent X posts about AI agents with Monid and summarize them. Tell me the price first.",
   "marketplace.plugin.monid.prompt.tools": "Which company data tools does Monid have, and what does each one cost?",
+  "marketplace.plugin.arca.tagline": "Task management and automation",
+  "marketplace.plugin.arca.description":
+    "Arca gives your agents task management and automation capabilities. Arca is a task management and automation tool that helps you manage your tasks and projects.",
+  "marketplace.plugin.arca.app": "Workspaces, tasks, and more, over Arca's MCP server with an API key.",
+  "marketplace.plugin.arca.prompt.workspaces": "What workspaces are in my Arca account?",
+  "marketplace.plugin.arca.prompt.listPending": "List all pending tasks in my Arca account?",
+  "marketplace.plugin.arca.prompt.newTask": "Create a new task in my Arca account.",
+  "marketplace.plugin.arca.auth.apiKey": "Arca API key",
+  "marketplace.plugin.arca.hint.apiKey": "Arca settings → API keys",
+  "marketplace.plugin.greip.tagline": "Fraud signals from your Greip account",
+  "marketplace.plugin.greip.description":
+    "Greip lets your agents perform real-time fraud and risk analysis. Greip is a fraud and risk analysis tool that helps you detect and prevent fraud and risk. You can use Greip to score email addresses, phone numbers, payments, as well as lookup services like IP addresses, domains, BINs, IBANs, and more.",
+  "marketplace.plugin.greip.app":
+    "Email scoring, phone scoring, payment scoring, IP address scoring, domain name lookup, BIN lookup, and IBAN lookup, over Greip's MCP server with browser sign-in.",
+  "marketplace.plugin.greip.prompt.todayAlerts": "What are the alerts for today?",
+  "marketplace.plugin.greip.prompt.accountInsights": "What are the insights for my account?",
+  "marketplace.plugin.greip.prompt.emailScoring": "Score an email address.",
+  "marketplace.plugin.greip.prompt.phoneScoring": "Score a phone number.",
+  "marketplace.plugin.greip.prompt.paymentScoring": "Score a payment.",
+  "marketplace.plugin.greip.prompt.ipScoring": "Score an IP address.",
+  "marketplace.plugin.greip.prompt.binLookup": "Lookup a Bank Identification Number (BIN).",
+  "marketplace.plugin.greip.prompt.ibanLookup": "Lookup an International Bank Account Number (IBAN).",
   "marketplace.auth.apiKey": "API key",
   "marketplace.auth.personalApiKey": "Personal API key",
   "marketplace.auth.createKey": "Create a key",

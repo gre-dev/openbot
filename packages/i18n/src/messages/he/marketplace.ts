@@ -2308,6 +2308,28 @@ export const messages = {
   "marketplace.plugin.monid.prompt.posts":
     "מצא עם Monid פוסטים אחרונים ב-X על סוכני AI וסכם אותם. אמור לי קודם מה המחיר.",
   "marketplace.plugin.monid.prompt.tools": "אילו כלים לנתוני חברות יש ב-Monid, וכמה עולה כל אחד מהם?",
+  "marketplace.plugin.arca.tagline": "ניהול משימות ואוטומציה",
+  "marketplace.plugin.arca.description":
+    "Arca מעניק לסוכנים שלך יכולות ניהול משימות ואוטומציה. Arca הוא כלי לניהול משימות ואוטומציה שעוזר לך לנהל את המשימות והפרויקטים שלך.",
+  "marketplace.plugin.arca.app": "מרחבי עבודה, משימות ועוד, דרך שרת MCP של Arca עם מפתח API.",
+  "marketplace.plugin.arca.prompt.workspaces": "אילו מרחבי עבודה יש בחשבון ה-Arca שלי?",
+  "marketplace.plugin.arca.prompt.listPending": "הצג את כל המשימות הממתינות בחשבון ה-Arca שלי.",
+  "marketplace.plugin.arca.prompt.newTask": "צור משימה חדשה בחשבון ה-Arca שלי.",
+  "marketplace.plugin.arca.auth.apiKey": "מפתח API של Arca",
+  "marketplace.plugin.arca.hint.apiKey": "הגדרות Arca → מפתחות API",
+  "marketplace.plugin.greip.tagline": "אותות הונאה מחשבון ה-Greip שלך",
+  "marketplace.plugin.greip.description":
+    "Greip מאפשר לסוכנים שלך לבצע ניתוח הונאה וסיכונים בזמן אמת. Greip הוא כלי לניתוח הונאה וסיכונים שעוזר לך לזהות ולמנוע הונאות וסיכונים. אפשר להשתמש ב-Greip כדי לתת ציון לכתובות דוא״ל, למספרי טלפון ולתשלומים, וכן לחפש שירותים כמו כתובות IP, דומיינים, BIN, IBAN ועוד.",
+  "marketplace.plugin.greip.app":
+    "מתן ציון לדוא״ל, לטלפון, לתשלום ולכתובת IP, וחיפוש שמות דומיין, BIN ו-IBAN, דרך שרת MCP של Greip עם התחברות בדפדפן.",
+  "marketplace.plugin.greip.prompt.todayAlerts": "מהן ההתראות להיום?",
+  "marketplace.plugin.greip.prompt.accountInsights": "מהן התובנות עבור החשבון שלי?",
+  "marketplace.plugin.greip.prompt.emailScoring": "תן ציון לכתובת דוא״ל.",
+  "marketplace.plugin.greip.prompt.phoneScoring": "תן ציון למספר טלפון.",
+  "marketplace.plugin.greip.prompt.paymentScoring": "תן ציון לתשלום.",
+  "marketplace.plugin.greip.prompt.ipScoring": "תן ציון לכתובת IP.",
+  "marketplace.plugin.greip.prompt.binLookup": "חפש Bank Identification Number (BIN).",
+  "marketplace.plugin.greip.prompt.ibanLookup": "חפש International Bank Account Number (IBAN).",
   "marketplace.auth.apiKey": "מפתח API",
   "marketplace.auth.personalApiKey": "מפתח API אישי",
   "marketplace.auth.createKey": "יצירת מפתח",

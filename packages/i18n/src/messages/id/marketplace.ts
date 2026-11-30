@@ -2695,6 +2695,28 @@ export const messages = {
     "Temukan postingan X terbaru tentang agen AI dengan Monid dan rangkum. Beri tahu saya harganya terlebih dahulu.",
   "marketplace.plugin.monid.prompt.tools":
     "Alat data perusahaan apa saja yang ada di Monid, dan berapa harga masing-masing?",
+  "marketplace.plugin.arca.tagline": "Manajemen tugas dan otomatisasi",
+  "marketplace.plugin.arca.description":
+    "Arca memberi agen Anda kemampuan manajemen tugas dan otomatisasi. Arca adalah alat manajemen tugas dan otomatisasi yang membantu Anda mengelola tugas dan proyek.",
+  "marketplace.plugin.arca.app": "Ruang kerja, tugas, dan lainnya, melalui server MCP Arca dengan kunci API.",
+  "marketplace.plugin.arca.prompt.workspaces": "Ruang kerja apa saja yang ada di akun Arca saya?",
+  "marketplace.plugin.arca.prompt.listPending": "Tampilkan semua tugas tertunda di akun Arca saya.",
+  "marketplace.plugin.arca.prompt.newTask": "Buat tugas baru di akun Arca saya.",
+  "marketplace.plugin.arca.auth.apiKey": "Kunci API Arca",
+  "marketplace.plugin.arca.hint.apiKey": "Pengaturan Arca → Kunci API",
+  "marketplace.plugin.greip.tagline": "Sinyal penipuan dari akun Greip Anda",
+  "marketplace.plugin.greip.description":
+    "Greip memungkinkan agen Anda melakukan analisis penipuan dan risiko secara real-time. Greip adalah alat analisis penipuan dan risiko yang membantu Anda mendeteksi dan mencegah penipuan serta risiko. Anda dapat menggunakan Greip untuk memberi skor alamat email, nomor telepon, pembayaran, serta mencari layanan seperti alamat IP, domain, BIN, IBAN, dan lainnya.",
+  "marketplace.plugin.greip.app":
+    "Pemberian skor email, telepon, pembayaran, dan alamat IP, serta pencarian nama domain, BIN, dan IBAN, melalui server MCP Greip dengan proses masuk di browser.",
+  "marketplace.plugin.greip.prompt.todayAlerts": "Apa saja peringatan untuk hari ini?",
+  "marketplace.plugin.greip.prompt.accountInsights": "Apa saja wawasan untuk akun saya?",
+  "marketplace.plugin.greip.prompt.emailScoring": "Beri skor sebuah alamat email.",
+  "marketplace.plugin.greip.prompt.phoneScoring": "Beri skor sebuah nomor telepon.",
+  "marketplace.plugin.greip.prompt.paymentScoring": "Beri skor sebuah pembayaran.",
+  "marketplace.plugin.greip.prompt.ipScoring": "Beri skor sebuah alamat IP.",
+  "marketplace.plugin.greip.prompt.binLookup": "Cari Bank Identification Number (BIN).",
+  "marketplace.plugin.greip.prompt.ibanLookup": "Cari International Bank Account Number (IBAN).",
   "marketplace.auth.apiKey": "Kunci API",
   "marketplace.auth.personalApiKey": "Kunci API pribadi",
   "marketplace.auth.createKey": "Buat kunci",

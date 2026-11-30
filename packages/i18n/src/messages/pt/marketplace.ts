@@ -2710,6 +2710,29 @@ export const messages = {
     "Encontre com o Monid posts recentes do X sobre agentes de IA e faça um resumo. Me diga o preço antes.",
   "marketplace.plugin.monid.prompt.tools":
     "Quais ferramentas de dados de empresas o Monid tem e quanto custa cada uma?",
+  "marketplace.plugin.arca.tagline": "Gerenciamento de tarefas e automação",
+  "marketplace.plugin.arca.description":
+    "O Arca oferece aos seus agentes recursos de gerenciamento de tarefas e automação. O Arca é uma ferramenta de gerenciamento de tarefas e automação que ajuda você a gerenciar suas tarefas e projetos.",
+  "marketplace.plugin.arca.app":
+    "Espaços de trabalho, tarefas e muito mais, através do servidor MCP do Arca com uma chave de API.",
+  "marketplace.plugin.arca.prompt.workspaces": "Quais espaços de trabalho estão na minha conta Arca?",
+  "marketplace.plugin.arca.prompt.listPending": "Liste todas as tarefas pendentes na minha conta Arca.",
+  "marketplace.plugin.arca.prompt.newTask": "Crie uma nova tarefa na minha conta Arca.",
+  "marketplace.plugin.arca.auth.apiKey": "Chave de API do Arca",
+  "marketplace.plugin.arca.hint.apiKey": "Configurações do Arca → Chaves de API",
+  "marketplace.plugin.greip.tagline": "Sinais de fraude da sua conta Greip",
+  "marketplace.plugin.greip.description":
+    "O Greip permite que seus agentes realizem análise de fraude e risco em tempo real. O Greip é uma ferramenta de análise de fraude e risco que ajuda você a detectar e prevenir fraudes e riscos. Você pode usar o Greip para pontuar endereços de e-mail, números de telefone e pagamentos, além de consultar serviços como endereços IP, domínios, BINs, IBANs e muito mais.",
+  "marketplace.plugin.greip.app":
+    "Pontuação de e-mails, telefones, pagamentos e endereços IP, e consulta de domínios, BINs e IBANs, através do servidor MCP do Greip com login pelo navegador.",
+  "marketplace.plugin.greip.prompt.todayAlerts": "Quais são os alertas de hoje?",
+  "marketplace.plugin.greip.prompt.accountInsights": "Quais são os insights da minha conta?",
+  "marketplace.plugin.greip.prompt.emailScoring": "Pontue um endereço de e-mail.",
+  "marketplace.plugin.greip.prompt.phoneScoring": "Pontue um número de telefone.",
+  "marketplace.plugin.greip.prompt.paymentScoring": "Pontue um pagamento.",
+  "marketplace.plugin.greip.prompt.ipScoring": "Pontue um endereço IP.",
+  "marketplace.plugin.greip.prompt.binLookup": "Consulte um Bank Identification Number (BIN).",
+  "marketplace.plugin.greip.prompt.ibanLookup": "Consulte um International Bank Account Number (IBAN).",
   "marketplace.auth.apiKey": "Chave de API",
   "marketplace.auth.personalApiKey": "Chave de API pessoal",
   "marketplace.auth.createKey": "Criar uma chave",
